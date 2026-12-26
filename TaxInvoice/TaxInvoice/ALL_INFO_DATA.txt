@@ -1,0 +1,119 @@
+TaxInvoiceApp/
+│
+├── components/
+│   ├── TaxItem.js
+│   ├── TaxGroupItem.js
+│   ├── ProductItem.js
+│   └── InvoiceItem.js
+│
+├── screens/
+│   ├── TaxesScreen.js
+│   ├── TaxGroupsScreen.js
+│   ├── ProductsScreen.js
+│   ├── CreateInvoiceScreen.js
+│   └── FinalInvoiceScreen.js
+│
+├── context/
+│   └── InvoiceContext.js
+│
+├── util/
+│   ├── http.js
+│   └── calculations.js
+│
+├── navigation/
+│   └── AppNavigator.js
+│
+└── App.js
+
+
+
+
+3. Application screens
+Here is what we'll implement on each screen.
+
+
+Screen 1: Taxes
+- Add new tax.
+- Enter tax name.
+- Enter tax percentage.
+- Display all existing taxes.
+- Edit and delete taxes.
+
+
+
+
+Screen 2: Tax Groups
+- Create tax group.
+- Select multiple taxes.
+- Calculate combined percentage.
+- Edit and delete groups.
+
+
+
+
+Screen 3: Products
+- Add product name.
+- Enter product price.
+- Select applicable tax group.
+- Display all products.
+
+
+
+
+Screen 4: Create Invoice
+- Display available products.
+- Add products to cart.
+- Change quantity.
+- Remove products.
+- Generate invoice.
+
+
+
+
+Screen 5: Final Invoice
+- Product-wise price.
+- Product-wise tax.
+- Total price.
+- Total tax.
+- Grand total.
+- Save invoice to Firebase.
+
+
+
+4. Tax calculation logic
+This is the most important part of our application.
+
+Suppose we have:
+Product	Price	Tax group
+Rice	₹50	No Tax
+Petrol	₹65	VAT
+Soap	₹10	SGST + CGST
+Our tax groups:
+Tax	Percentage
+VAT	1.846%
+SGST	10%
+CGST	10%
+Calculation:
+
+Soap
+- Price = ₹10
+- SGST = 10% of 10 = ₹1
+- CGST = 10% of 10 = ₹1
+- Total tax = ₹2
+Petrol
+- Price = ₹65
+- VAT = 1.846% of 65 ≈ ₹1.20
+Final output:
+--------------------------------
+Product       Price      Tax
+--------------------------------
+Soap           10        2
+Petrol         65        1.2
+--------------------------------
+Total          75        3.2
+
+Grand Total              78.2
+--------------------------------
+
+
+We'll create a reusable JavaScript function for this calculation rather than writing tax calculations separately on different screens.

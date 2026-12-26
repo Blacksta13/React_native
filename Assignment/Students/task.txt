@@ -1,0 +1,59 @@
+npx create-expo-app@latest MyApp --template blank
+
+25. Practice exercises
+Where to use: Practice.
+What it does: Exercises by level.
+Logic: Build each one without copying, then compare.
+Try each exercise before looking for a solution.
+
+Level 1 — Components and state
+Create a screen with a TextInput for student name.
+Display the typed name below the input.
+Add a button that clears the input.
+Add a counter using useState.
+
+Level 2 — Lists and props
+Create an array of five students.
+Display it using FlatList.
+Create a separate StudentItem component.
+Pass name, email and ID through props.
+Add a delete button and remove the selected student.
+
+Level 3 — Navigation
+Create Students and ManageStudent screens.
+Add a button to open ManageStudent.
+Pass { studentId: item.id }.
+Read it with route.params.
+Add a Details screen and pass only an ID.
+Test navigate, goBack and replace.
+
+Level 4 — Forms
+Create name, email and course inputs.
+Use one state object.
+Use a generic input-change handler.
+Validate empty name and invalid email.
+Reuse the form for Add and Edit.
+
+Level 5 — REST API and Firebase
+Test GET in Postman first.
+Write fetchStudents().
+Display the response in FlatList.
+Write storeStudent() using POST.
+Capture the generated Firebase ID.
+Write updateStudent() using PUT.
+Write patchStudent() using PATCH.
+Write deleteStudent() using DELETE.
+Show loading and error messages.
+Test all operations in Postman and in the app.
+
+Level 6 — Authentication
+Create a signup form.
+Validate email and password.
+Connect Firebase signup API.
+Read the returned ID token.
+Create AuthContext.
+Connect the login API.
+Store the session securely.
+Restore the session when the app starts.
+Show different navigators for logged-in and logged-out users.
+Add logout and test protected database rules.
