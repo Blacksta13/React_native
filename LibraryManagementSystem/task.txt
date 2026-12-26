@@ -1,0 +1,93 @@
+## **Project Problem Statement: Library Management System – React Native Application**
+
+Develop a **Library Management System** using React Native that allows users to manage authors and their books.
+
+The application should provide functionality to add, edit, delete, and view authors and books. Each author can have multiple books associated with their name.
+
+### **Main Requirements**
+
+1\. **Author Management**
+
+- Add a new author with their name and details.
+- Edit author information.
+- Delete an author.
+- Display all authors in alphabetical order (A–Z) by author name.
+
+2\. **Book Management**
+
+- Add new books and assign them to an existing author.
+- Edit book details.
+- Delete books.
+- Store details such as book title, description, publication year, and author.
+
+3\. **Author-wise Book Visualization**
+
+- Display a list of authors alphabetically.
+- When the user selects an author, display all books written by that author.
+- Show the author's name as a heading.
+- Display the author's books in alphabetical order by book title.
+
+4\. **Search Functionality**
+
+- Search for authors by name.
+- Search for books by title.
+
+### **Example of Expected Application Behaviour**
+
+## **Library Management**
+
+**Authors (A–Z)**
+
+Example
+
+**A. P. J. Abdul Kalam**
+
+Books by this author
+
+Ignited Minds
+
+India 2020
+
+Wings of Fire
+
+**Chetan Bhagat**
+
+Books by this author
+
+2 States
+
+Five Point Someone
+
+Half Girlfriend
+
+**J. K. Rowling**
+
+Books by this author
+
+Harry Potter and the Chamber of Secrets
+
+Harry Potter and the Philosopher's Stone
+
+### **Technical Requirements**
+
+- Frontend: React Native
+- Navigation: React Navigation (Stack and Drawer)
+- State Management: React Context API
+- Backend/Database: Firebase Realtime Database
+- API Communication: Axios
+- CRUD Operations: Create, Read, Update, Delete
+
+### **Expected Learning Outcomes**
+
+By completing this project, you should understand:
+
+- One-to-many relationships (One Author → Multiple Books).
+- Managing related data in Firebase.
+- Performing CRUD operations using REST APIs.
+- Using React Context API for state management.
+- Displaying sorted data using JavaScript's `sort()`.
+- Passing author IDs between screens using navigation parameters.
+
+**Important database relationship:** Each book should store an `authorId` so that multiple books can be connected to one author.
+
+This is a good intermediate-level React Native project because it combines CRUD operations, API integration, navigation, state management, and relational data handling.
